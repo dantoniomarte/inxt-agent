@@ -22,8 +22,8 @@
     "bip39": "^3.1.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "typescript": "^7.0.2"
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
   },
   "description": "Agent access to Internxt Drive: E2EE CLI + MCP server (pi, hermes, Claude, any MCP client)",
   "license": "MIT"
